@@ -90,7 +90,7 @@ endif
 all: $(LIBGIFSO) libgif.a $(LIBUTILSO) libutil.a $(UTILS)
 ifeq ($(UNAME), Darwin)
 else
-	$(MAKE) -C doc
+
 endif
 
 $(UTILS):: libgif.a libutil.a
